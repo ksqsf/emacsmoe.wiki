@@ -8,9 +8,9 @@ This feature is inspired by [this VSCode theme](https://marketplace.visualstudio
 
 The shadow is determined by three factors:
 
-* `blur`, a float
-* `color`, 
-* `offset`, 
+* `blur`, a float.
+* `color`, any value that can be interpreted as color. Default = foreground.
+* `offset`, a pair `(x . y)`. Default = `(0 . 0)`.
 
 A new text property `shadow`, which is interpreted as follows.
 
@@ -19,6 +19,8 @@ A new text property `shadow`, which is interpreted as follows.
 * a cons `(blur . color)`
 * a list `(blur color)`
 * a list `(blur color offset)`
+
+This design implies that `blur` is required if the shadow is to be displayed.
 
 ## Implementation
 
