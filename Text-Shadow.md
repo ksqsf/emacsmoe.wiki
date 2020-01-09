@@ -12,7 +12,7 @@ The shadow is determined by three factors:
 * `color`, any value that can be interpreted as color. Default = foreground.
 * `offset`, a pair `(x . y)`. Default = `(0 . 0)`.
 
-A new text property `shadow`, which is interpreted as follows.
+A new face attribute `shadow`, which is interpreted as follows.
 
 * `nil`: no shadow shall be displayed.
 * a float value `blur`: taken for the blur, other parameters are the default values.
