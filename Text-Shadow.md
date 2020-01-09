@@ -22,7 +22,7 @@ A new face attribute `shadow`, which is interpreted as follows.
 
 This design implies that `blur` is required if the shadow is to be displayed.
 
-## To Be Considered
+## Unresolved
 
 * How to customize the default values of color and offset?
 
