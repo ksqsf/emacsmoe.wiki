@@ -32,8 +32,9 @@ This design implies that `blur` is required if the shadow is to be displayed.
 
 A new face attribute is introduced. Relevant files:
 
-* `xfaces.c`
-* `dispextern.h`
+* `xfaces.c`, internal handling of face attributes
+* `dispextern.h`, extended definition of data structures
+* `faces.el`, the user-visible interface
 
 ### macOS
 
@@ -43,4 +44,4 @@ Core Graphics has a function `CGContextSetShadowWithColor`. That's it. Relevant 
 
 ### Linux
 
-TBD.
+TBD. Currently, the GUI Emacs running on Linux X windows makes use of Cairo.
