@@ -28,4 +28,19 @@ This design implies that `blur` is required if the shadow is to be displayed.
 
 ## Implementation
 
+### Generic
+
+A new face attribute is introduced. Relevant files:
+
+* `xfaces.c`
+* `dispextern.h`
+
+### macOS
+
+Core Graphics has a function `CGContextSetShadowWithColor`. That's it. Relevant files:
+
+* `macfont.m`
+
+### Linux
+
 TBD.
