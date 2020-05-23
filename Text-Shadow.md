@@ -44,4 +44,8 @@ Core Graphics has a function `CGContextSetShadowWithColor`. That's it. Relevant 
 
 ### Linux
 
-TBD. Currently, the GUI Emacs running on Linux X windows makes use of Cairo.
+TBD. <delete>Currently, the GUI Emacs running on Linux X windows makes use of Cairo.</delete> Not really so. Emacs has got quite a few different font drivers (`ftcrfont`, `ftcrhbfont`, `xftfont`, `xfthbfont`, `ftxfont`, `xfont`). See `x-create-frame` in `xfns.c`. Fortunately, the HarfBuzz variants don't seem to introduce a different drawing function... I intend to only implement this feature for the Cairo drivers. Relevant files:
+
+* `ftcrfont.c`
+
+Note to myself: Ridiculously, Cairo doesn't have a blur function, considering it supports hardware acceleration. I'll roll out my own naive version, but that's going to be slow for not using GPU.
