@@ -50,4 +50,4 @@ TBD. ~~Currently, the GUI Emacs running on Linux X windows makes use of Cairo.~~
 
 Note to myself: Ridiculously, Cairo doesn't have a blur function, considering it supports hardware acceleration. I'll roll out my own naive version, but that's going to be slow for not using GPU.
 
-Obviously, Gaussian blur is too slow (CPU).
+Obviously, Gaussian blur is unacceptably slow (CPU).
